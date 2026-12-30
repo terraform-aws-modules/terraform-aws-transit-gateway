@@ -110,6 +110,7 @@ module "tgw_peer" {
       transit_gateway_default_route_table_association = false
       transit_gateway_default_route_table_propagation = false
 
+      # This attachment supports both address families. Use "::/0" for an IPv6 default route.
       vpc_route_table_ids  = module.vpc1.private_route_table_ids
       tgw_destination_cidr = "0.0.0.0/0"
 
